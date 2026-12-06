@@ -13,8 +13,8 @@ nav:
   - About: about/me.md
   #- Master project:
      # - Initial ideas: project/project.md
-  - Deliverables Year I:
-      - Term 1:
+  - Deliverables:
+      - Year I / Term I:
           - Design Studio I:
             - Context: year1/term1/01-design-studio-I/context.md
             - Prototypes: year1/term1/01-design-studio-I/prototypes.md
@@ -30,7 +30,7 @@ nav:
           - Design with Others: year1/term1/05-design-with-others.md
           - Fundamentals for Future Makers: year1/term1/06-fundamentals-for-future-makers.md
           - Narratives I: year1/term1/07-narratives-I.md
-      - Term 2:
+      - Year I / Term II:
          - Design Studio II:
            - Problematize: year1/term2/design-studio-II/problematize.md
          - Narratives II: year1/term2/narratives-II.md 
@@ -41,12 +41,11 @@ nav:
            - StepScapes: year1/term2/cognitive-orgies/stepscape.md
          - Situated Design Practices: year1/term2/situated-design-practices.md
          - Extended Intelligences III: year1/term2/extended-intelligences-III.md
-      - Term 3:
+      - Year I / Term III:
          - Design Studio III: year1/term3/design-studio-III.md
          - Cognitive Orgies: year1/term3/cognitive-orgies-III.md
          - MDEFest Fabrication: year1/term3/mdefest-fabrication.md
-  - Deliverables Year II:
-      - Term 1:
+      - Year II / Term I:
         - Business Innovation: year2/term1/01-business-innovation.md
 
           
