@@ -21,17 +21,17 @@ Screen time came out on top. The market is huge and the need comes up every day.
 
 It's also a crowded space, and we knew that. Screen Time, app blockers and focus tools all exist. So the question was never "should people use their phones less?" It was whether there is a gap those tools leave open.
 
-#### What we mean by "unintentional"
+### What we mean by "unintentional"
 We didn't want to build another tool that shames people into using their phone less. A phone is also where recipes, calls, music and long-distance friendships live, so cutting it off isn't the goal.
 
 The real problem is automatic use: reaching for the phone before you've decided anything. We framed the project around that distinction. One of our interviewees said she had time to keep reading her book and chose her phone instead, "which made me a bit sad." That's the moment we wanted to work on.
 
-#### First, we tested on ourselves
+### First, we tested on ourselves
 Before asking anyone else, we ran a small first-person experiment. Sıla tracked her usual behaviour for a few days. Then she compared a designated phone spot on its own against the same spot with prompts. The question was simple: does a pause actually help, or does it just annoy me?
 
 We set the bar on purpose. A "deliberate choice" could include using the phone, and lower screen time was only a secondary measure. We also said plainly that a short trial can't prove lasting behaviour change or tell us anything about other people. It could only tell us whether the idea was worth pursuing.
 
-#### Then we talked to eleven people
+### Then we talked to eleven people
 We wrote an interview guide that asks about real situations rather than opinions: walk me through yesterday, tell me about the last time your phone use went differently than you meant, what have you tried? We deliberately included people who were happy with their habits. Then we interviewed 11 people in November 2026.
 
 The results, against the thresholds we set in advance:
@@ -42,7 +42,7 @@ The results, against the thresholds we set in advance:
 
 That last point corrected us. Our assumption that the problem is "too much screen time" turned out to be wrong. People don't have a screen problem. They have a few specific apps that pull them in. So we pivoted: nook's prompts focus on those apps and don't try to manage total screen time.
 
-#### Meet nook
+### Meet nook
 <img width="1280" height="853" alt="WhatsApp Image 2026-11-12 at 12 34 39" src="https://github.com/user-attachments/assets/33165e71-46e3-4885-b6de-293c2a9908dc" />
 
 nook is a phone booth for your home. It's a small wall-mounted station that hangs by the door, with a deliberately warm, arched shape. It works in three steps:
@@ -89,7 +89,7 @@ We're looking for 20 people to hang a nook on their wall this winter. It's free 
 
 You can join the waiting list at nook-landingpage.netlify.app. It takes a minute, and there's no payment and no commitment.
 
-#### What we learned along the way
+### What we learned along the way
 **Run the cheapest test first.** Our own two-week experiment and eleven conversations did more than any amount of planning would have.
 **Let your assumptions be wrong.** "Too much screen time" was our founding idea, and the interviews told us otherwise.
 **Label your guesses.** Putting "Guess" next to a number made the plan more honest and showed us exactly what to test next.
