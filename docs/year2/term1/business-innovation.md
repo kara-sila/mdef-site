@@ -1,6 +1,7 @@
 # Business Innovation
 
 ## Nook: Pick Up Your Phone on Purpose
+[Landing Page](https://nook-landingpage.netlify.app/)
 <img width="549" height="641" alt="Screenshot 2026-12-06 at 17 24 09" src="https://github.com/user-attachments/assets/ba404a4b-90fd-4cd0-bf2f-12c250d18a15" />
 
 ### The itch we started with
