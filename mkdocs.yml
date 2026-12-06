@@ -16,35 +16,35 @@ nav:
   - Deliverables:
       - Year I / Term I:
           - Design Studio I:
-            - Context: year1/term1/01-design-studio-I/context.md
-            - Prototypes: year1/term1/01-design-studio-I/prototypes.md
-            - Act:Corridor: year1/term1/01-design-studio-I/act-corridor.md
-            - Act:Uniqlo: year1/term1/01-design-studio-I/act-uniqlo.md
-            - Design Dialogues: year1/term1/01-design-studio-I/design-dialogues.md
-          - Atlas of Weak Signals: year1/term1/02-atlas-of-weak-signals.md
-          - Living With Your Own Ideas: year1/term1/03-living-with-your-own-ideas.md
+            - Context: term1/01-design-studio-I/context.md
+            - Prototypes: term1/01-design-studio-I/prototypes.md
+            - Act:Corridor: term1/01-design-studio-I/act-corridor.md
+            - Act:Uniqlo: term1/01-design-studio-I/act-uniqlo.md
+            - Design Dialogues: term1/01-design-studio-I/design-dialogues.md
+          - Atlas of Weak Signals: term1/02-atlas-of-weak-signals.md
+          - Living With Your Own Ideas: term1/03-living-with-your-own-ideas.md
           - Unpacking Tech Systems:
-            - Forensics of Obsolesence: year1/term1/04-unpacking-tech-systems/forensics.md
-            - The Machine Paradox: year1/term1/04-unpacking-tech-systems/the-machine-paradox.md
-            - The Reflection: year1/term1/04-unpacking-tech-systems/the-reflection.md
-          - Design with Others: year1/term1/05-design-with-others.md
-          - Fundamentals for Future Makers: year1/term1/06-fundamentals-for-future-makers.md
-          - Narratives I: year1/term1/07-narratives-I.md
+            - Forensics of Obsolesence: term1/04-unpacking-tech-systems/forensics.md
+            - The Machine Paradox: term1/04-unpacking-tech-systems/the-machine-paradox.md
+            - The Reflection: term1/04-unpacking-tech-systems/the-reflection.md
+          - Design with Others: term1/05-design-with-others.md
+          - Fundamentals for Future Makers: term1/06-fundamentals-for-future-makers.md
+          - Narratives I: term1/07-narratives-I.md
       - Year I / Term II:
          - Design Studio II:
-           - Problematize: year1/term2/design-studio-II/problematize.md
-         - Narratives II: year1/term2/narratives-II.md 
-         - Extended Intelligences II: year1/term2/extended-intelligences-II.md
-         - Other Species: year1/term2/other-species-II.md
+           - Problematize: term2/design-studio-II/problematize.md
+         - Narratives II: term2/narratives-II.md 
+         - Extended Intelligences II: term2/extended-intelligences-II.md
+         - Other Species: term2/other-species-II.md
          - Cognitive Orgies: 
-           - The Altered Present Metronom: year1/term2/cognitive-orgies/the-altered-present-metronom.md
-           - StepScapes: year1/term2/cognitive-orgies/stepscape.md
-         - Situated Design Practices: year1/term2/situated-design-practices.md
-         - Extended Intelligences III: year1/term2/extended-intelligences-III.md
+           - The Altered Present Metronom: term2/cognitive-orgies/the-altered-present-metronom.md
+           - StepScapes: term2/cognitive-orgies/stepscape.md
+         - Situated Design Practices: term2/situated-design-practices.md
+         - Extended Intelligences III: term2/extended-intelligences-III.md
       - Year I / Term III:
-         - Design Studio III: year1/term3/design-studio-III.md
-         - Cognitive Orgies: year1/term3/cognitive-orgies-III.md
-         - MDEFest Fabrication: year1/term3/mdefest-fabrication.md
+         - Design Studio III: term3/design-studio-III.md
+         - Cognitive Orgies: term3/cognitive-orgies-III.md
+         - MDEFest Fabrication: term3/mdefest-fabrication.md
       - Year II / Term I:
         - Business Innovation: year2/term1/01-business-innovation.md
 
