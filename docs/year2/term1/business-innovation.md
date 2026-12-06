@@ -3,12 +3,12 @@
 ## Nook: Pick Up Your Phone on Purpose
 <img width="549" height="641" alt="Screenshot 2026-12-06 at 17 24 09" src="https://github.com/user-attachments/assets/ba404a4b-90fd-4cd0-bf2f-12c250d18a15" />
 
-#### The itch we started with
+### The itch we started with
 Both of us use our phones a lot. We pick them up without deciding to, usually in the small gaps of the day: coming through the door, between tasks, waiting for the kettle. Ten minutes later we're still scrolling and can't say why we started.
 
 That was the starting point for our Business Innovation class at IAAC. We're Sıla Kara (product and industrial design) and Ayal Bark (research and interviews). The brief was to find an unmet need strong enough to support a repeatable business, then test it before building anything.
 
-#### Choosing the problem
+### Choosing the problem
 We scored five ideas on how much they matter, how big the market is, how easy it is to enter, and how well they fit our team. The ideas were:
 
 - language learning for international students
